@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CasaIrlanda | Preço Real de Venda de Imóveis na Irlanda</title>
+    <meta name="description" content="Consulte o histórico real de vendas do Property Price Register irlandês. Descubra quanto os imóveis na sua rua realmente venderam. Dados oficiais do governo irlandês.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#0f172a">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" aria-label="Página inicial">
+                <div class="logo-mark">🏠</div>
+                <div class="logo-text">
+                    <span class="logo-name">CasaIrlanda</span>
+                    <span class="logo-tag">Preço Real</span>
+                </div>
+            </a>
+            <div class="nav-links">
+                <a href="#busca" class="nav-link">Buscar</a>
+                <a href="#como-funciona" class="nav-link">Como funciona</a>
+                <a href="#confianca" class="nav-link">Por que confiar</a>
+                <a href="#relatorio" class="nav-btn btn btn-primary">Relatório - €9,90</a>
+            </div>
+            <button class="nav-mobile" id="nav-mobile" aria-label="Abrir menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero" id="hero">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Dados oficiais do Property Price Register (PSRA)
+                </div>
+                <h1 class="hero-title">
+                    Qual o <strong>preço real</strong> <br>de venda desse imóvel?
+                </h1>
+                <p class="hero-sub">
+                    Consulte o histórico oficial de vendas residenciais na Irlanda desde 2010.
+                    Sem cadastro, sem surpresa. Dados do governo, apresentados com clareza.
+                </p>
+                <div class="hero-search">
+                    <div class="search-wrapper">
+                        <div class="search-icon">🔍</div>
+                        <input type="text" id="busca-input" placeholder="Endereço, cidade ou Eircode (ex: D24Y161)" autocomplete="off">
+                        <button id="busca-btn" class="btn btn-primary btn-search">Buscar preço</button>
+                    </div>
+                    <div class="search-hints">
+                        <span class="hint-chip" data-term="D24Y161">D24Y161</span>
+                        <span class="hint-chip" data-term="Dublin 24">Dublin 24</span>
+                        <span class="hint-chip" data-term="Ballycullen">Ballycullen</span>
+                        <span class="hint-chip" data-term="Galway">Galway</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="stat-card stat-card-1">
+                    <div class="stat-number">810.000+</div>
+                    <div class="stat-label">vendas registradas</div>
+                </div>
+                <div class="stat-card stat-card-2">
+                    <div class="stat-number">2010</div>
+                    <div class="stat-label">dados desde</div>
+                </div>
+                <div class="stat-card stat-card-3">
+                    <div class="stat-number">26</div>
+                    <div class="stat-label">condados</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Confiança / Prova social -->
+    <section class="confianca" id="confianca">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Por que milhares confiam nos dados oficiais</h2>
+                <p class="section-sub">O Property Price Register é mantido pelo governo irlandês (PSRA). Cada venda registrada é um fato, não uma estimativa.</p>
+            </div>
+            <div class="confianca-grid">
+                <div class="conf-card">
+                    <div class="conf-icon">🏛️</div>
+                    <h3>Fonte oficial</h3>
+                    <p>Dados diretos do Property Price Register da Irlanda. Sem intermediários, sem vieses de corretor.</p>
+                </div>
+                <div class="conf-card">
+                    <div class="conf-icon">📊</div>
+                    <h3>Histórico completo</h3>
+                    <p>Mais de 810 mil vendas residenciais registradas desde 2010, em todos os 26 condados.</p>
+                </div>
+                <div class="conf-card">
+                    <div class="conf-icon">🇮🇪</div>
+                    <h3>Foco na Irlanda</h3>
+                    <p>Dado específico do mercado imobiliário irlandês, não genérico da Europa.</p>
+                </div>
+                <div class="conf-card">
+                    <div class="conf-icon">🔒</div>
+                    <h3>Sem cadastro</h3>
+                    <p>Busque livremente. Não exigimos email, telefone ou cartão para ver os preços.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como funciona -->
+    <section class="como-funciona" id="como-funciona">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Como funciona em 30 segundos</h2>
+                <p class="section-sub">Do endereço ao valor real, sem complicação.</p>
+            </div>
+            <div class="passos">
+                <div class="passo">
+                    <div class="passo-badge">01</div>
+                    <h3>Busque o endereço</h3>
+                    <p>Digite o endereço, cidade ou Eircode do imóvel na Irlanda.</p>
+                </div>
+                <div class="passo passo-divisor">
+                    <div class="passo-badge">02</div>
+                    <h3>Veja vendas reais</h3>
+                    <p>O sistema busca no registro oficial e mostra preços, datas e locais exatos.</p>
+                </div>
+                <div class="passo">
+                    <div class="passo-badge">03</div>
+                    <h3>Decida com confiança</h3>
+                    <p>Compare com imóveis parecidos na rua e saiba se o preço pedido é justo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resultados -->
+    <section class="resultados" id="resultados" style="display:none;">
+        <div class="container">
+            <div class="result-header">
+                <div>
+                    <h2 class="result-title">Resultados para <span id="termo-busca"></span></h2>
+                    <p class="result-sub" id="contador"></p>
+                </div>
+                <button id="limpar-busca" class="btn btn-outline">Nova busca</button>
+            </div>
+            <div class="filtros">
+                <label class="filtro-label">Ordenar por</label>
+                <select id="ordenar" class="select">
+                    <option value="data">Mais recentes primeiro</option>
+                    <option value="preco-desc">Preço mais alto</option>
+                    <option value="preco-asc">Preço mais baixo</option>
+                </select>
+            </div>
+            <div class="cards-grid" id="cards-grid"></div>
+        </div>
+    </section>
+
+    <!-- Relatório pago -->
+    <section class="relatorio" id="relatorio">
+        <div class="container relatorio-container">
+            <div class="relatorio-texto">
+                <div class="relato-badge">Relatório detalhado</div>
+                <h2 class="relato-title">Quer o retrato completo do valor?</h2>
+                <p class="relato-sub">
+                    O buscador mostra as vendas recentes de graça. O <strong>Relatório Completo</strong> transforma esses dados em uma análise de valor que você pode levar a um corretor ou banco.
+                </p>
+                <ul class="relato-lista">
+                    <li><span class="check">✓</span> Histórico completo de vendas do imóvel e da rua</li>
+                    <li><span class="check">✓</span> Comparativo com imóveis similares no condado</li>
+                    <li><span class="check">✓</span> Estimativa de valor de mercado atualizada</li>
+                    <li><span class="check">✓</span> Exportação em PDF para banco ou corretor</li>
+                    <li><span class="check">✓</span> Alerta por email quando houver nova venda na sua rua</li>
+                </ul>
+                <div class="preco-bloco">
+                    <span class="preco-antigo">€29</span>
+                    <span class="preco-atual">€9,90</span>
+                    <span class="preco-nota">pagamento único • sem assinatura</span>
+                </div>
+                <button id="comprar-relatorio" class="btn btn-primary btn-large btn-comprar">
+                    Comprar Relatório - €9,90
+                </button>
+                <p class="relato-nota">Pagamento seguro via Stripe. Relatório enviado por email em até 5 minutos.</p>
+            </div>
+            <div class="relatorio-preview">
+                <div class="preview-card">
+                    <div class="preview-header">
+                        <div class="preview-tipo">Relatório de Valor</div>
+                        <div class="preview-data">Gerado em 20/11/2026</div>
+                    </div>
+                    <div class="preview-corpo">
+                        <div class="preview-linha">
+                            <span>Imóvel</span>
+                            <strong>40 Hunters Hall, Ballycullen, Dublin 24</strong>
+                        </div>
+                        <div class="preview-linha">
+                            <span>Última venda</span>
+                            <strong>€382.000</strong>
+                            <span class="preview-data-small">20/11/2026</span>
+                        </div>
+                        <div class="preview-linha">
+                            <span>Eircode</span>
+                            <strong>D24Y161</strong>
+                        </div>
+                        <div class="preview-linha">
+                            <span>Tipo</span>
+                            <strong>Casa / Apartamento usado</strong>
+                        </div>
+                        <div class="preview-divisor"></div>
+                        <div class="preview-linha destaque">
+                            <span>Valor estimado hoje</span>
+                            <strong>€410.000 - €445.000</strong>
+                        </div>
+                        <div class="preview-metricas">
+                            <div class="metrica">
+                                <div class="metrica-valor">8</div>
+                                <div class="metrica-label">vendas na rua (12 meses)</div>
+                            </div>
+                            <div class="metrica">
+                                <div class="metrica-valor">€4.200</div>
+                                <div class="metrica-label">preço médio por m²</div>
+                            </div>
+                            <div class="metrica">
+                                <div class="metrica-valor">+4,2%</div>
+                                <div class="metrica-label">valorização anual</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="preview-footer">
+                        <small>Documento gerado a partir do Property Price Register (PSRA)</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="cta-final">
+        <div class="cta-card">
+            <div class="cta-texto">
+                <h2>Pronto para saber o valor real?</h2>
+                <p>Busque qualquer endereço na Irlanda de graça. Pague apenas se quiser o relatório detalhado.</p>
+            </div>
+            <a href="#busca" class="btn btn-primary btn-large">Fazer uma busca grátis</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <div class="logo-mark">🏠</div>
+                    <div class="logo-text">
+                        <span class="logo-name">CasaIrlanda</span>
+                    </div>
+                </div>
+                <p class="footer-texto">Preços reais de venda de imóveis na Irlanda, a partir de dados oficiais do Property Price Register.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Produto</h4>
+                <ul class="footer-links">
+                    <li><a href="#busca">Buscar imóvel</a></li>
+                    <li><a href="#relatorio">Relatório completo</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Empresa</h4>
+                <ul class="footer-links">
+                    <li><a href="#como-funciona">Como funciona</a></li>
+                    <li><a href="#confianca">Por que confiar</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Termos de uso</a></li>
+                    <li><a href="#">Privacidade</a></li>
+                    <li><a href="#">Fontes de dados</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-disclaimer"><strong>Aviso:</strong> Os dados são do Property Price Register (PSRA) da Irlanda. Este site não é afiliado ao governo irlandês. Os valores são históricos e não constituem avaliação profissional.</p>
+            <p class="footer-copy">© 2026 CasaIrlanda. Dados gratuitos do governo irlandês.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
